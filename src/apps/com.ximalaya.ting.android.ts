@@ -17,6 +17,12 @@ export default defineGkdApp({
           matches: '[vid="xm_ad_host_count_down_text"][visibleToUser=true]',
           snapshotUrls: 'https://i.gkd.li/i/26164799', //https://github.com/user-attachments/files/26164799/file.zip
         },
+        {
+          // 第三方开屏广告(如滴滴)的跳过按钮无资源 id, 只能按 text 定位
+          // 快照: E:\gkd\snapshot-1796218111618.zip (com.ximalaya.ting.android.host.activity.MainActivity)
+          // "跳过"节点非 clickable, 默认 click 动作自动回退 clickCenter 点击中心
+          matches: '[text="跳过"][width<500 && height<300][visibleToUser=true]',
+        },
       ],
     },
     {
